@@ -46,7 +46,7 @@ dependencies (`oxigraph`, `oxrdf`, `flate2`, `anyhow`), no HTTP client, no reaso
 crates become 149.
 
 ```toml
-frona-ontologies = { git = "…", tag = "ont-<pinned>", default-features = false }
+frona-ontologies = { version = "0.1.0", default-features = false }
 ```
 
 ```rust
@@ -181,7 +181,7 @@ resolving.
 ones, so a release is reproducible from a laptop.
 
 ```bash
-mise install                        # rust 1.95.0, jq
+mise install                        # rust 1.99.1, jq
 mise run build                      # all sources → dist/
 mise run build:one kbpedia          # just one
 mise run test                       # the guards
